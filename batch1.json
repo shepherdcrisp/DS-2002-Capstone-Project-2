@@ -1,0 +1,17 @@
+{"customer_id": 11000, "event_type": "Product View", "event_time": "2004-05-03T20:59:00", "page": "Helmet"}
+{"customer_id": 11040, "event_type": "Product Review", "event_time": "2004-03-26T14:48:00", "page": "Bike Stand"}
+{"customer_id": 11042, "event_type": "Product Review", "event_time": "2004-03-11T03:39:00", "page": "Mountain Tire"}
+{"customer_id": 11040, "event_type": "Checkout", "event_time": "2004-04-06T13:15:00", "page": "Home"}
+{"customer_id": 11024, "event_type": "Checkout", "event_time": "2004-04-07T06:57:00", "page": "Home"}
+{"customer_id": 11034, "event_type": "Add to Cart", "event_time": "2004-06-29T16:38:00", "page": "Road Tire"}
+{"customer_id": 11012, "event_type": "Add to Cart", "event_time": "2004-04-09T23:09:00", "page": "Mountain-500"}
+{"customer_id": 11041, "event_type": "Product Review", "event_time": "2004-03-14T19:45:00", "page": "Road Tire"}
+{"customer_id": 11010, "event_type": "Product View", "event_time": "2004-05-10T20:53:00", "page": "HL Road Frame"}
+{"customer_id": 11011, "event_type": "Checkout", "event_time": "2004-06-24T02:26:00", "page": "Helmet"}
+{"customer_id": 11004, "event_type": "Website Visit", "event_time": "2004-05-26T10:32:00", "page": "Mountain-500"}
+{"customer_id": 11047, "event_type": "Checkout", "event_time": "2004-06-15T15:45:00", "page": "Touring Tire"}
+{"customer_id": 11012, "event_type": "Add to Cart", "event_time": "2004-01-28T02:43:00", "page": "Mountain-500"}
+{"customer_id": 11019, "event_type": "Website Visit", "event_time": "2004-05-04T14:22:00", "page": "Mountain-500"}
+{"customer_id": 11027, "event_type": "Website Visit", "event_time": "2004-04-16T01:49:00", "page": "Water Bottle"}
+{"customer_id": 11040, "event_type": "Product View", "event_time": "2004-04-08T15:51:00", "page": "HL Road Frame"}
+{"customer_id": 11042, "event_type": "Add to Cart", "event_time": "2004-03-26T02:59:00", "page": "Water Bottle"}

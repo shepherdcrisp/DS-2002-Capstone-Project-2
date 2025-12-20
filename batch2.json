@@ -1,0 +1,17 @@
+{"customer_id": 11020, "event_type": "Checkout", "event_time": "2004-01-30T22:53:00", "page": "Accessories"}
+{"customer_id": 11016, "event_type": "Checkout", "event_time": "2004-06-19T11:46:00", "page": "Helmet"}
+{"customer_id": 11010, "event_type": "Checkout", "event_time": "2004-02-04T07:23:00", "page": "Chainring"}
+{"customer_id": 11016, "event_type": "Add to Cart", "event_time": "2004-04-08T12:50:00", "page": "Water Bottle"}
+{"customer_id": 11017, "event_type": "Product View", "event_time": "2004-06-26T19:18:00", "page": "Gloves"}
+{"customer_id": 11010, "event_type": "Website Visit", "event_time": "2004-01-07T16:24:00", "page": "Touring Tire"}
+{"customer_id": 11019, "event_type": "Product Review", "event_time": "2004-04-01T23:13:00", "page": "HL Road Frame"}
+{"customer_id": 11036, "event_type": "Product View", "event_time": "2004-06-21T09:08:00", "page": "Water Bottle"}
+{"customer_id": 11022, "event_type": "Product Review", "event_time": "2004-04-09T18:17:00", "page": "Gloves"}
+{"customer_id": 11009, "event_type": "Add to Cart", "event_time": "2004-06-19T08:37:00", "page": "Chainring"}
+{"customer_id": 11044, "event_type": "Product View", "event_time": "2004-06-28T04:01:00", "page": "Bike Stand"}
+{"customer_id": 11011, "event_type": "Product View", "event_time": "2004-02-06T15:39:00", "page": "Home"}
+{"customer_id": 11038, "event_type": "Checkout", "event_time": "2004-06-25T01:08:00", "page": "Mountain-500"}
+{"customer_id": 11005, "event_type": "Product Review", "event_time": "2004-05-23T09:33:00", "page": "Home"}
+{"customer_id": 11013, "event_type": "Website Visit", "event_time": "2004-05-10T23:12:00", "page": "Helmet"}
+{"customer_id": 11005, "event_type": "Product Review", "event_time": "2004-01-04T04:41:00", "page": "Road Tire"}
+{"customer_id": 11026, "event_type": "Website Visit", "event_time": "2004-04-11T13:11:00", "page": "Gloves"}

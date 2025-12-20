@@ -1,0 +1,16 @@
+{"customer_id": 11013, "event_type": "Add to Cart", "event_time": "2004-04-15T22:21:00", "page": "Road Tire"}
+{"customer_id": 11000, "event_type": "Product View", "event_time": "2004-04-17T14:47:00", "page": "Chainring"}
+{"customer_id": 11001, "event_type": "Add to Cart", "event_time": "2004-02-20T18:27:00", "page": "Gloves"}
+{"customer_id": 11044, "event_type": "Product Review", "event_time": "2004-04-16T15:40:00", "page": "Mountain-500"}
+{"customer_id": 11024, "event_type": "Website Visit", "event_time": "2004-01-09T11:49:00", "page": "Home"}
+{"customer_id": 11029, "event_type": "Website Visit", "event_time": "2004-03-13T10:41:00", "page": "Road Tire"}
+{"customer_id": 11032, "event_type": "Product View", "event_time": "2004-04-16T04:13:00", "page": "Water Bottle"}
+{"customer_id": 11049, "event_type": "Checkout", "event_time": "2004-03-13T14:16:00", "page": "Mountain Tire"}
+{"customer_id": 11029, "event_type": "Product Review", "event_time": "2004-04-17T07:51:00", "page": "Road Tire"}
+{"customer_id": 11040, "event_type": "Website Visit", "event_time": "2004-02-28T17:20:00", "page": "Gloves"}
+{"customer_id": 11014, "event_type": "Product Review", "event_time": "2004-05-23T17:51:00", "page": "Water Bottle"}
+{"customer_id": 11036, "event_type": "Add to Cart", "event_time": "2004-03-27T08:31:00", "page": "Mountain-500"}
+{"customer_id": 11017, "event_type": "Product View", "event_time": "2004-02-24T17:04:00", "page": "Touring Tire"}
+{"customer_id": 11021, "event_type": "Checkout", "event_time": "2004-03-17T07:22:00", "page": "Bike Stand"}
+{"customer_id": 11029, "event_type": "Checkout", "event_time": "2004-05-02T01:26:00", "page": "Chainring"}
+{"customer_id": 11017, "event_type": "Website Visit", "event_time": "2004-06-22T02:19:00", "page": "Water Bottle"}
